@@ -1,0 +1,27 @@
+{
+  "name": "tmp-semi-repro",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rspack build"
+  },
+  "dependencies": {
+    "@douyinfe/semi-icons": "2.99.2",
+    "@douyinfe/semi-icons-lab": "2.99.2",
+    "@douyinfe/semi-ui": "2.99.2",
+    "@semi-bot/semi-theme-2.99.2-build-fail": "^1.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@douyinfe/semi-rspack-plugin": "2.99.2",
+    "@rspack/cli": "^2.0.1",
+    "@rspack/core": "^2.0.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "sass": "^1.99.0",
+    "sass-loader": "^16.0.0",
+    "typescript": "^5.7.0"
+  }
+}
